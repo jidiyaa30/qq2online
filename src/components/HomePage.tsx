@@ -6,11 +6,11 @@ import TrackedCTALink from "./TrackedCTALink";
 
 const infoRows = [
   { label: "App Name", value: "QQ2 Game APK" },
-  { label: "Version", value: "1.7.1 (Latest 2026)" },
-  { label: "App Size", value: "21.98 MB" },
+  { label: "Version", value: "1.3.6 (Latest 2026)" },
+  { label: "App Size", value: "29 MB" },
   { label: "Platform", value: "Android 5.0+" },
   { label: "Game Library", value: "500+ Premium Titles" },
-  { label: "Sign-Up Bonus", value: "Rs. 200 Free" },
+  { label: "Sign-Up Bonus", value: "Rs. 500 Free" },
   { label: "Login Method", value: "Mobile Number / Email" },
   { label: "Withdrawal", value: "UPI, Net Banking, IMPS" },
   { label: "Updates", value: "Weekly New Content" },
@@ -210,6 +210,43 @@ export default function HomePage() {
               </svg>
               Get QQ2 Game Now
             </TrackedCTALink>
+          </div>
+        </div>
+      </section>
+
+      {/* App Screenshots */}
+      <section className="section-padding bg-surface">
+        <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 py-3 sm:py-5 relative">
+          <div className="text-center mb-10">
+            <span className="inline-block px-3 py-1 rounded-full bg-primary-100 text-primary text-sm font-medium mb-4">
+              App Preview
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-text-primary mb-3">
+              QQ2 Game App Screenshots
+            </h2>
+            <p className="text-text-secondary max-w-lg mx-auto">
+              Take a look inside the QQ2 Game app — explore referral rewards, VIP bonuses, game providers, and more.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+            {[
+              { src: "/img/1.jpeg", alt: "QQ2 Game Refer and Earn - Invite friends and earn ₹100 referral bonus" },
+              { src: "/img/2.jpeg", alt: "QQ2 Game Agent Jackpot and Invitation Rewards with leaderboard rankings" },
+              { src: "/img/5.jpeg", alt: "QQ2 Game VIP Bonus ₹77,777+ exclusive rewards for VIP members" },
+              { src: "/img/4.jpeg", alt: "QQ2 Game Free Bonus ₹200 to ₹500 for new players with free spins" },
+              { src: "/img/3.jpeg", alt: "QQ2 Game Referral Reward - Invite a friend and get ₹80 bonus" },
+            ].map((img, i) => (
+              <div key={i} className="card overflow-hidden">
+                <Image
+                  src={img.src}
+                  alt={img.alt}
+                  width={300}
+                  height={600}
+                  className="w-full h-auto object-cover rounded-lg"
+                  loading="lazy"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -426,7 +463,7 @@ export default function HomePage() {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {[
               { step: "1", icon: "📝", title: "Register", desc: "Sign up using your mobile number" },
-              { step: "2", icon: "🎉", title: "Get Bonus", desc: "Receive Rs.200 sign-up bonus instantly" },
+              { step: "2", icon: "🎉", title: "Get Bonus", desc: "Receive Rs.500 sign-up bonus instantly" },
               { step: "3", icon: "🎮", title: "Play Games", desc: "Choose from 500+ premium games" },
               { step: "4", icon: "✅", title: "Complete Tasks", desc: "Earn daily rewards and bonuses" },
               { step: "5", icon: "💸", title: "Withdraw", desc: "Cash out via UPI or bank transfer" },
