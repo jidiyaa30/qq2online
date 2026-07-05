@@ -17,7 +17,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://qq2online.com/sitemap.xml",
-    host: "https://qq2online.com",
+    sitemap: "https://qq2online.in/sitemap.xml",
+    host: "https://qq2online.in",
   };
 }

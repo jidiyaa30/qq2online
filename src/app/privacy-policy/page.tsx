@@ -3,28 +3,28 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy Policy – QQ2 Gaming",
-  description: "Read the QQ2 Gaming privacy policy. Learn how qq2online.com collects, uses, and protects your personal information when you visit our independent informational website.",
-  keywords: ["QQ2 Game privacy policy", "QQ2 Gaming privacy", "qq2online.com privacy"],
+  description: "Read the QQ2 Gaming privacy policy. Learn how qq2online.in collects, uses, and protects your personal information when you visit our independent informational website.",
+  keywords: ["QQ2 Game privacy policy", "QQ2 Gaming privacy", "qq2online.in privacy"],
   openGraph: {
     title: "Privacy Policy – QQ2 Gaming",
-    description: "Learn how qq2online.com collects, uses, and protects your personal information.",
-    url: "https://qq2online.com/privacy-policy",
+    description: "Learn how qq2online.in collects, uses, and protects your personal information.",
+    url: "https://qq2online.in/privacy-policy",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Privacy Policy" }],
   },
   twitter: {
     card: "summary",
     title: "Privacy Policy – QQ2 Gaming",
-    description: "Learn how qq2online.com collects, uses, and protects your personal information.",
+    description: "Learn how qq2online.in collects, uses, and protects your personal information.",
   },
-  alternates: { canonical: "https://qq2online.com/privacy-policy" },
+  alternates: { canonical: "https://qq2online.in/privacy-policy" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Privacy Policy", item: "https://qq2online.com/privacy-policy" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Privacy Policy", item: "https://qq2online.in/privacy-policy" },
   ],
 };
 
@@ -60,14 +60,14 @@ export default function PrivacyPolicyPage() {
           <div className="bg-primary-50 border border-red-200 rounded-xl p-6 mb-10">
             <h2 className="text-lg font-bold text-primary mb-2">Independent Website Notice</h2>
             <p className="text-gray-700 text-sm leading-relaxed">
-              qq2online.com is an independently operated informational website. We are not the official developer or publisher of the QQ2 Game application. This privacy policy covers only the data practices of this website (qq2online.com) and does not govern the QQ2 Game app itself. For the app&apos;s own privacy practices, please refer to the privacy policy provided within the application.
+              qq2online.in is an independently operated informational website. We are not the official developer or publisher of the QQ2 Game application. This privacy policy covers only the data practices of this website (qq2online.in) and does not govern the QQ2 Game app itself. For the app&apos;s own privacy practices, please refer to the privacy policy provided within the application.
             </p>
           </div>
 
           <div className="space-y-10 text-gray-700 leading-relaxed">
             <div>
               <h2 className="text-2xl font-bold mb-3">1. Information We Collect</h2>
-              <p className="mb-3">When you visit qq2online.com, we may automatically collect certain non-personal information, including:</p>
+              <p className="mb-3">When you visit qq2online.in, we may automatically collect certain non-personal information, including:</p>
               <ul className="list-disc pl-6 space-y-1 text-sm">
                 <li>Browser type and version</li>
                 <li>Operating system</li>
@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-2xl font-bold mb-3">3. Cookies & Tracking Technologies</h2>
               <p className="text-sm">
-                qq2online.com may use cookies and similar tracking technologies (such as web beacons and local storage) to enhance your browsing experience and collect aggregate analytics data. You can control cookie behavior through your browser settings. Disabling cookies may affect certain site features but will not prevent you from accessing informational content.
+                qq2online.in may use cookies and similar tracking technologies (such as web beacons and local storage) to enhance your browsing experience and collect aggregate analytics data. You can control cookie behavior through your browser settings. Disabling cookies may affect certain site features but will not prevent you from accessing informational content.
               </p>
             </div>
 
@@ -106,7 +106,7 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-2xl font-bold mb-3">5. External Links</h2>
               <p className="text-sm">
-                This website contains links to external sites, including the QQ2 Game application portal and related resources. We are not responsible for the privacy practices or content of those external sites. We encourage you to review the privacy policies of any third-party site you visit through links on qq2online.com.
+                This website contains links to external sites, including the QQ2 Game application portal and related resources. We are not responsible for the privacy practices or content of those external sites. We encourage you to review the privacy policies of any third-party site you visit through links on qq2online.in.
               </p>
             </div>
 
@@ -120,7 +120,7 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-2xl font-bold mb-3">7. Children&apos;s Privacy</h2>
               <p className="text-sm">
-                qq2online.com is not directed at individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe a child has provided us with personal data, please contact us immediately so we can take steps to remove that information.
+                qq2online.in is not directed at individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe a child has provided us with personal data, please contact us immediately so we can take steps to remove that information.
               </p>
             </div>
 

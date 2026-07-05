@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game Security Guide – How Your Data Stays Safe in 2026",
     description:
       "Complete guide to QQ2 Game security: encryption, 2FA setup, privacy policies, and safe download practices.",
-    url: "https://qq2online.com/blog/qq2-game-security-guide",
+    url: "https://qq2online.in/blog/qq2-game-security-guide",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Security Guide" }],
   },
   twitter: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "Complete guide to QQ2 Game security: encryption, 2FA setup, privacy policies, and safe download practices.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-security-guide" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-security-guide" },
 };
 
 const articleJsonLd = {
@@ -35,12 +35,12 @@ const articleJsonLd = {
   headline: "QQ2 Game Security Guide – How Your Data Stays Safe in 2026",
   description:
     "Learn how QQ2 Game protects your data with encryption, two-factor authentication, and secure download practices. A complete security guide for players.",
-  url: "https://qq2online.com/blog/qq2-game-security-guide",
+  url: "https://qq2online.in/blog/qq2-game-security-guide",
   datePublished: "2026-05-30",
   dateModified: "2026-05-30",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-security-guide" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-security-guide" },
   keywords: "QQ2 security, QQ2 safe, is QQ2 game safe, QQ2 data protection, QQ2 two-factor authentication",
 };
 
@@ -48,9 +48,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Security Guide", item: "https://qq2online.com/blog/qq2-game-security-guide" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Security Guide", item: "https://qq2online.in/blog/qq2-game-security-guide" },
   ],
 };
 
@@ -226,7 +226,7 @@ export default function QQ2SecurityGuidePage() {
                 </p>
                 <div className="space-y-4">
                   {[
-                    { title: "Download Only from qq2online.com", desc: "The official QQ2 Game website is the only authorized distribution channel. Do not download the APK from third-party app stores, APK mirror sites, or file-sharing platforms. Even if the file appears identical, repackaged APKs can contain hidden malware that is invisible during installation." },
+                    { title: "Download Only from qq2online.in", desc: "The official QQ2 Game website is the only authorized distribution channel. Do not download the APK from third-party app stores, APK mirror sites, or file-sharing platforms. Even if the file appears identical, repackaged APKs can contain hidden malware that is invisible during installation." },
                     { title: "Verify the File Size and Name", desc: "The official QQ2 Game APK is approximately 42 MB and named with a recognizable pattern (e.g., QQ2Game-latest.apk). If the file you downloaded is significantly smaller or larger, or has an unusual filename, delete it immediately and re-download from the official source." },
                     { title: "Keep Play Protect Enabled", desc: "Google Play Protect scans all APK installations — even those from outside the Play Store. Ensure it remains enabled at all times (Settings → Security → Google Play Protect). It provides an additional verification layer that can catch known malware signatures." },
                     { title: "Update Promptly", desc: "Security patches are included in every QQ2 Game update. When a new version is available, install it as soon as possible. Running outdated versions leaves your device exposed to vulnerabilities that have already been identified and fixed in newer releases." },

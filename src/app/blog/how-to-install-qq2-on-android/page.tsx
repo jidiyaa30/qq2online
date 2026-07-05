@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "How to Install QQ2 Game on Android – Complete Installation Guide 2026",
     description:
       "Complete guide to installing QQ2 Game on Android. Pre-installation checklist, step-by-step walkthrough, post-install setup, and troubleshooting.",
-    url: "https://qq2online.com/blog/how-to-install-qq2-on-android",
+    url: "https://qq2online.in/blog/how-to-install-qq2-on-android",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Install QQ2 Game on Android" }],
   },
   twitter: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "Complete guide to installing QQ2 Game on Android. Step-by-step walkthrough with troubleshooting.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/how-to-install-qq2-on-android" },
+  alternates: { canonical: "https://qq2online.in/blog/how-to-install-qq2-on-android" },
 };
 
 const articleJsonLd = {
@@ -34,12 +34,12 @@ const articleJsonLd = {
   headline: "How to Install QQ2 Game on Android – Complete Installation Guide 2026",
   description:
     "Learn how to install QQ2 Game on any Android device. Covers pre-installation checklist, step-by-step setup, post-install configuration, and troubleshooting.",
-  url: "https://qq2online.com/blog/how-to-install-qq2-on-android",
+  url: "https://qq2online.in/blog/how-to-install-qq2-on-android",
   datePublished: "2026-06-20",
   dateModified: "2026-06-20",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/how-to-install-qq2-on-android" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/how-to-install-qq2-on-android" },
   keywords: "install QQ2, QQ2 installation, QQ2 game install android, how to install QQ2 game",
 };
 
@@ -47,9 +47,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Install QQ2 on Android", item: "https://qq2online.com/blog/how-to-install-qq2-on-android" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Install QQ2 on Android", item: "https://qq2online.in/blog/how-to-install-qq2-on-android" },
   ],
 };
 

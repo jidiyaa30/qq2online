@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Game Download – Get the Full Platform on Android for Free",
     description: "Download QQ2 Game for Android in under 2 minutes. Free, safe, 500+ games.",
-    url: "https://qq2online.com/qq2-game-download",
+    url: "https://qq2online.in/qq2-game-download",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Download" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Game Download – Free for Android", description: "Download QQ2 Game and access 500+ premium games.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-game-download" },
+  alternates: { canonical: "https://qq2online.in/qq2-game-download" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Game Download", item: "https://qq2online.com/qq2-game-download" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Game Download", item: "https://qq2online.in/qq2-game-download" },
   ],
 };
 

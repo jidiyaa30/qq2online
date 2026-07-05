@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Game Register – Create Your Free Account in 60 Seconds",
     description: "Register for QQ2 Game. Free, fast, and includes a welcome bonus.",
-    url: "https://qq2online.com/qq2-game-register",
+    url: "https://qq2online.in/qq2-game-register",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Register" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Game Register – Free Account", description: "Create your QQ2 Game account in 60 seconds.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-game-register" },
+  alternates: { canonical: "https://qq2online.in/qq2-game-register" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Game Register", item: "https://qq2online.com/qq2-game-register" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Game Register", item: "https://qq2online.in/qq2-game-register" },
   ],
 };
 

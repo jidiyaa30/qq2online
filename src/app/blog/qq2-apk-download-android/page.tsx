@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "How to Download QQ2 Game APK on Android – Step by Step Guide",
     description:
       "Step-by-step tutorial to download and install the latest QQ2 Game APK on Android. Includes troubleshooting and safety tips.",
-    url: "https://qq2online.com/blog/qq2-apk-download-android",
+    url: "https://qq2online.in/blog/qq2-apk-download-android",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Download QQ2 Game APK on Android" }],
   },
   twitter: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: "Step-by-step tutorial to download and install the latest QQ2 Game APK on Android.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-apk-download-android" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-apk-download-android" },
 };
 
 const articleJsonLd = {
@@ -37,12 +37,12 @@ const articleJsonLd = {
   headline: "How to Download QQ2 Game APK on Android – Step by Step Guide",
   description:
     "Download the latest QQ2 Game APK on any Android device. Covers system requirements, installation, troubleshooting, and safety tips.",
-  url: "https://qq2online.com/blog/qq2-apk-download-android",
+  url: "https://qq2online.in/blog/qq2-apk-download-android",
   datePublished: "2026-06-28",
   dateModified: "2026-06-28",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-apk-download-android" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-apk-download-android" },
   keywords: "QQ2 APK download, download QQ2 Game, QQ2 APK Android, QQ2 Game APK download, QQ2 latest version",
 };
 
@@ -50,9 +50,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Download QQ2 APK", item: "https://qq2online.com/blog/qq2-apk-download-android" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Download QQ2 APK", item: "https://qq2online.in/blog/qq2-apk-download-android" },
   ],
 };
 

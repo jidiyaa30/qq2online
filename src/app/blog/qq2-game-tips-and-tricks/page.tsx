@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game Tips & Tricks – 15 Pro Strategies to Win More in 2026",
     description:
       "Master QQ2 Game with 15 proven tips and tricks covering beginner to advanced strategies, bankroll management, and VIP optimization.",
-    url: "https://qq2online.com/blog/qq2-game-tips-and-tricks",
+    url: "https://qq2online.in/blog/qq2-game-tips-and-tricks",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Tips and Tricks" }],
   },
   twitter: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "Master QQ2 Game with 15 proven tips covering beginner to advanced strategies.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-tips-and-tricks" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-tips-and-tricks" },
 };
 
 const articleJsonLd = {
@@ -34,12 +34,12 @@ const articleJsonLd = {
   headline: "QQ2 Game Tips & Tricks – 15 Pro Strategies to Win More in 2026",
   description:
     "Master QQ2 Game with 15 proven tips and tricks. Covers beginner strategies, advanced techniques, bankroll management, and VIP program secrets.",
-  url: "https://qq2online.com/blog/qq2-game-tips-and-tricks",
+  url: "https://qq2online.in/blog/qq2-game-tips-and-tricks",
   datePublished: "2026-06-15",
   dateModified: "2026-06-15",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-tips-and-tricks" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-tips-and-tricks" },
   keywords: "QQ2 game tips, QQ2 tricks, QQ2 strategies, QQ2 how to win",
 };
 
@@ -47,9 +47,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Tips & Tricks", item: "https://qq2online.com/blog/qq2-game-tips-and-tricks" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Tips & Tricks", item: "https://qq2online.in/blog/qq2-game-tips-and-tricks" },
   ],
 };
 

@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Download QQ2 – Official Link & Complete Setup Walkthrough",
     description: "Download QQ2 from the official source. Complete setup walkthrough included.",
-    url: "https://qq2online.com/download-qq2",
+    url: "https://qq2online.in/download-qq2",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Download QQ2" }],
   },
   twitter: { card: "summary_large_image", title: "Download QQ2 – Official Link & Setup Guide", description: "Download QQ2 and set up your account in minutes.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/download-qq2" },
+  alternates: { canonical: "https://qq2online.in/download-qq2" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Download QQ2", item: "https://qq2online.com/download-qq2" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Download QQ2", item: "https://qq2online.in/download-qq2" },
   ],
 };
 

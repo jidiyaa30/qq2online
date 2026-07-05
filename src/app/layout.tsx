@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://qq2online.com"),
+  metadataBase: new URL("https://qq2online.in"),
   title: {
     default: "QQ2 Game – Download APK, Login, Register & Complete Guide 2026",
     template: "%s | QQ2 Game",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     "qq2game",
     "qq2online",
   ],
-  authors: [{ name: "qq2online.com" }],
-  creator: "qq2online.com",
-  publisher: "qq2online.com",
+  authors: [{ name: "qq2online.in" }],
+  creator: "qq2online.in",
+  publisher: "qq2online.in",
   robots: {
     index: true,
     follow: true,
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://qq2online.com",
+    url: "https://qq2online.in",
     siteName: "QQ2 Game",
     title: "QQ2 Game – Download APK, Login, Register & Complete Guide 2026",
     description:
@@ -93,23 +93,23 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://qq2online.com/#website",
-      url: "https://qq2online.com",
+      "@id": "https://qq2online.in/#website",
+      url: "https://qq2online.in",
       name: "QQ2 Game",
       description:
         "QQ2 Game is a premium Android gaming platform. Download APK, register, login, and explore features.",
       potentialAction: {
         "@type": "SearchAction",
-        target: "https://qq2online.com/?s={search_term_string}",
+        target: "https://qq2online.in/?s={search_term_string}",
         "query-input": "required name=search_term_string",
       },
     },
     {
       "@type": "Organization",
-      "@id": "https://qq2online.com/#organization",
+      "@id": "https://qq2online.in/#organization",
       name: "QQ2 Game",
-      url: "https://qq2online.com",
-      logo: "https://qq2online.com/logo.webp",
+      url: "https://qq2online.in",
+      logo: "https://qq2online.in/logo.webp",
       sameAs: [
         "https://www.facebook.com/qq2game",
         "https://t.me/qq2game"

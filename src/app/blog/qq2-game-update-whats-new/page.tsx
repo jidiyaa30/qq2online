@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game Latest Update – What's New in Version 2026",
     description:
       "Full breakdown of the latest QQ2 Game update — new games, performance boosts, UI refresh, and critical bug fixes.",
-    url: "https://qq2online.com/blog/qq2-game-update-whats-new",
+    url: "https://qq2online.in/blog/qq2-game-update-whats-new",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Latest Update 2026" }],
   },
   twitter: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "Full breakdown of the latest QQ2 Game update — new games, performance boosts, and bug fixes.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-update-whats-new" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-update-whats-new" },
 };
 
 const articleJsonLd = {
@@ -35,12 +35,12 @@ const articleJsonLd = {
   headline: "QQ2 Game Latest Update – What's New in Version 2026",
   description:
     "Discover everything new in the latest QQ2 Game update. New games, performance improvements, UI changes, bug fixes, and how to update.",
-  url: "https://qq2online.com/blog/qq2-game-update-whats-new",
+  url: "https://qq2online.in/blog/qq2-game-update-whats-new",
   datePublished: "2026-05-20",
   dateModified: "2026-05-20",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-update-whats-new" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-update-whats-new" },
   keywords: "QQ2 update, QQ2 latest version, QQ2 new version, QQ2 game update 2026, QQ2 changelog",
 };
 
@@ -48,9 +48,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Latest Update", item: "https://qq2online.com/blog/qq2-game-update-whats-new" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Latest Update", item: "https://qq2online.in/blog/qq2-game-update-whats-new" },
   ],
 };
 

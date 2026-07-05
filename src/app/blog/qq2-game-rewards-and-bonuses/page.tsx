@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game Rewards & Bonuses – Maximize Your Earnings in 2026",
     description:
       "Complete breakdown of QQ2 Game rewards, bonuses, VIP tiers, and referral commissions. Maximize your earnings with proven strategies.",
-    url: "https://qq2online.com/blog/qq2-game-rewards-and-bonuses",
+    url: "https://qq2online.in/blog/qq2-game-rewards-and-bonuses",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Rewards & Bonuses" }],
   },
   twitter: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "Complete breakdown of QQ2 Game rewards, bonuses, VIP tiers, and referral commissions.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-rewards-and-bonuses" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-rewards-and-bonuses" },
 };
 
 const articleJsonLd = {
@@ -35,12 +35,12 @@ const articleJsonLd = {
   headline: "QQ2 Game Rewards & Bonuses – Maximize Your Earnings in 2026",
   description:
     "Discover every QQ2 Game reward and bonus available in 2026. Learn about daily login bonuses, VIP tiers, referral commissions, tournament prizes, and tips to maximize earnings.",
-  url: "https://qq2online.com/blog/qq2-game-rewards-and-bonuses",
+  url: "https://qq2online.in/blog/qq2-game-rewards-and-bonuses",
   datePublished: "2026-06-05",
   dateModified: "2026-06-05",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-rewards-and-bonuses" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-rewards-and-bonuses" },
   keywords: "QQ2 rewards, QQ2 bonuses, QQ2 daily bonus, QQ2 VIP program, QQ2 game rewards",
 };
 
@@ -48,9 +48,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Rewards & Bonuses", item: "https://qq2online.com/blog/qq2-game-rewards-and-bonuses" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Rewards & Bonuses", item: "https://qq2online.in/blog/qq2-game-rewards-and-bonuses" },
   ],
 };
 

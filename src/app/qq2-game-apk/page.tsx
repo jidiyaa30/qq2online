@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Game APK – Download the Full Gaming Package for Android",
     description: "Download the QQ2 Game APK and access 500+ premium games on your Android device.",
-    url: "https://qq2online.com/qq2-game-apk",
+    url: "https://qq2online.in/qq2-game-apk",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game APK" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Game APK – Full Gaming Package for Android", description: "Download QQ2 Game APK for 500+ premium games.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-game-apk" },
+  alternates: { canonical: "https://qq2online.in/qq2-game-apk" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Game APK", item: "https://qq2online.com/qq2-game-apk" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Game APK", item: "https://qq2online.in/qq2-game-apk" },
   ],
 };
 

@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Game Features – Complete Platform Feature Breakdown",
     description: "Deep dive into every feature QQ2 Game offers — games, rewards, security, and more.",
-    url: "https://qq2online.com/qq2-game-features",
+    url: "https://qq2online.in/qq2-game-features",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Features" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Game Features", description: "Everything QQ2 Game has to offer — a full feature breakdown.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-game-features" },
+  alternates: { canonical: "https://qq2online.in/qq2-game-features" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Game Features", item: "https://qq2online.com/qq2-game-features" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Game Features", item: "https://qq2online.in/qq2-game-features" },
   ],
 };
 

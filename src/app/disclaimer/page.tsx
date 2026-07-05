@@ -3,28 +3,28 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Disclaimer – QQ2 Gaming",
-  description: "Read the qq2online.com disclaimer. Understand the terms under which this independent informational website provides content about QQ2 Game.",
-  keywords: ["QQ2 Game disclaimer", "QQ2 Gaming disclaimer", "qq2online.com disclaimer"],
+  description: "Read the qq2online.in disclaimer. Understand the terms under which this independent informational website provides content about QQ2 Game.",
+  keywords: ["QQ2 Game disclaimer", "QQ2 Gaming disclaimer", "qq2online.in disclaimer"],
   openGraph: {
     title: "Disclaimer – QQ2 Gaming",
-    description: "Understand the terms under which qq2online.com provides content about QQ2 Game.",
-    url: "https://qq2online.com/disclaimer",
+    description: "Understand the terms under which qq2online.in provides content about QQ2 Game.",
+    url: "https://qq2online.in/disclaimer",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Disclaimer" }],
   },
   twitter: {
     card: "summary",
     title: "Disclaimer – QQ2 Gaming",
-    description: "Understand the terms under which qq2online.com provides content about QQ2 Game.",
+    description: "Understand the terms under which qq2online.in provides content about QQ2 Game.",
   },
-  alternates: { canonical: "https://qq2online.com/disclaimer" },
+  alternates: { canonical: "https://qq2online.in/disclaimer" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Disclaimer", item: "https://qq2online.com/disclaimer" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Disclaimer", item: "https://qq2online.in/disclaimer" },
   ],
 };
 
@@ -60,7 +60,7 @@ export default function DisclaimerPage() {
           <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-6 mb-10">
             <h2 className="text-lg font-bold text-yellow-800 mb-2">Important Notice</h2>
             <p className="text-gray-700 text-sm leading-relaxed">
-              Please read this disclaimer carefully before using qq2online.com. By accessing and using this website, you acknowledge that you have read, understood, and agree to be bound by the terms outlined below.
+              Please read this disclaimer carefully before using qq2online.in. By accessing and using this website, you acknowledge that you have read, understood, and agree to be bound by the terms outlined below.
             </p>
           </div>
 
@@ -68,14 +68,14 @@ export default function DisclaimerPage() {
             <div>
               <h2 className="text-2xl font-bold mb-3">1. Independent Website</h2>
               <p className="text-sm">
-                qq2online.com is an independently operated informational website. We are not affiliated with, endorsed by, or officially connected to the developers, publishers, or operators of the QQ2 Game application. All product names, logos, brands, and trademarks mentioned on this site are the property of their respective owners and are used here solely for informational and descriptive purposes.
+                qq2online.in is an independently operated informational website. We are not affiliated with, endorsed by, or officially connected to the developers, publishers, or operators of the QQ2 Game application. All product names, logos, brands, and trademarks mentioned on this site are the property of their respective owners and are used here solely for informational and descriptive purposes.
               </p>
             </div>
 
             <div>
               <h2 className="text-2xl font-bold mb-3">2. Content Accuracy</h2>
               <p className="text-sm">
-                The information provided on qq2online.com — including guides, tutorials, feature descriptions, and general platform details — is compiled from publicly available sources and our own research. While we strive to keep content accurate and up to date, we make no warranties or representations regarding the completeness, reliability, or timeliness of any information on this site. Features, requirements, and availability of the QQ2 Game application may change without notice.
+                The information provided on qq2online.in — including guides, tutorials, feature descriptions, and general platform details — is compiled from publicly available sources and our own research. While we strive to keep content accurate and up to date, we make no warranties or representations regarding the completeness, reliability, or timeliness of any information on this site. Features, requirements, and availability of the QQ2 Game application may change without notice.
               </p>
             </div>
 
@@ -89,14 +89,14 @@ export default function DisclaimerPage() {
             <div>
               <h2 className="text-2xl font-bold mb-3">4. No Guarantees</h2>
               <p className="text-sm">
-                qq2online.com does not guarantee any specific outcomes from using the QQ2 Game application or following the guides published on this site. All content is provided on an &ldquo;as-is&rdquo; and &ldquo;as-available&rdquo; basis without warranties of any kind, express or implied. This includes, but is not limited to, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+                qq2online.in does not guarantee any specific outcomes from using the QQ2 Game application or following the guides published on this site. All content is provided on an &ldquo;as-is&rdquo; and &ldquo;as-available&rdquo; basis without warranties of any kind, express or implied. This includes, but is not limited to, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
               </p>
             </div>
 
             <div>
               <h2 className="text-2xl font-bold mb-3">5. User Responsibility</h2>
               <p className="text-sm">
-                You are solely responsible for your decisions and actions when using information from this website. This includes ensuring that downloading and using the QQ2 Game application complies with all applicable laws and regulations in your jurisdiction. qq2online.com shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your access to or use of this site or any external resources linked herein.
+                You are solely responsible for your decisions and actions when using information from this website. This includes ensuring that downloading and using the QQ2 Game application complies with all applicable laws and regulations in your jurisdiction. qq2online.in shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your access to or use of this site or any external resources linked herein.
               </p>
             </div>
 

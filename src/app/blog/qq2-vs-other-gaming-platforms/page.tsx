@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game vs Other Gaming Platforms – Honest Comparison 2026",
     description:
       "Detailed comparison of QQ2 Game against competing platforms. Covers games, security, performance, rewards, and overall value.",
-    url: "https://qq2online.com/blog/qq2-vs-other-gaming-platforms",
+    url: "https://qq2online.in/blog/qq2-vs-other-gaming-platforms",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game vs Other Gaming Platforms" }],
   },
   twitter: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: "Detailed comparison of QQ2 Game against competing gaming platforms in 2026.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-vs-other-gaming-platforms" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-vs-other-gaming-platforms" },
 };
 
 const articleJsonLd = {
@@ -34,12 +34,12 @@ const articleJsonLd = {
   headline: "QQ2 Game vs Other Gaming Platforms – Honest Comparison 2026",
   description:
     "Compare QQ2 Game against other top gaming platforms. Covers game library, security, performance, rewards, and overall value.",
-  url: "https://qq2online.com/blog/qq2-vs-other-gaming-platforms",
+  url: "https://qq2online.in/blog/qq2-vs-other-gaming-platforms",
   datePublished: "2026-06-10",
   dateModified: "2026-06-10",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-vs-other-gaming-platforms" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-vs-other-gaming-platforms" },
   keywords: "QQ2 vs, QQ2 comparison, QQ2 game review, best gaming platform android",
 };
 
@@ -47,9 +47,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "QQ2 vs Other Platforms", item: "https://qq2online.com/blog/qq2-vs-other-gaming-platforms" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "QQ2 vs Other Platforms", item: "https://qq2online.in/blog/qq2-vs-other-gaming-platforms" },
   ],
 };
 

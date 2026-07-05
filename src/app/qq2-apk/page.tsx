@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 APK – Official Download for Android (Safe & Free)",
     description: "Get the official QQ2 APK for Android. Safe, verified, under 60 MB.",
-    url: "https://qq2online.com/qq2-apk",
+    url: "https://qq2online.in/qq2-apk",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 APK Download" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 APK – Official Download for Android", description: "Get the official QQ2 APK. Safe, free, under 60 MB.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-apk" },
+  alternates: { canonical: "https://qq2online.in/qq2-apk" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 APK", item: "https://qq2online.com/qq2-apk" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 APK", item: "https://qq2online.in/qq2-apk" },
   ],
 };
 

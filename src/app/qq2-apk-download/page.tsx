@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 APK Download – Step-by-Step Guide for All Android Devices",
     description: "Complete QQ2 APK download guide for Samsung, Xiaomi, Oppo, Vivo, and more.",
-    url: "https://qq2online.com/qq2-apk-download",
+    url: "https://qq2online.in/qq2-apk-download",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 APK Download Guide" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 APK Download Guide", description: "Device-specific QQ2 APK download instructions.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-apk-download" },
+  alternates: { canonical: "https://qq2online.in/qq2-apk-download" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 APK Download", item: "https://qq2online.com/qq2-apk-download" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 APK Download", item: "https://qq2online.in/qq2-apk-download" },
   ],
 };
 
@@ -106,7 +106,7 @@ export default function QQ2ApkDownloadPage() {
           <h2 className="text-3xl font-bold text-center mb-10">Download Safety Tips</h2>
           <div className="max-w-3xl mx-auto">
             <ul className="space-y-4">
-              <li className="flex gap-3"><span className="text-primary font-bold">✓</span><span className="text-gray-700">Always download the QQ2 APK from <strong>qq2online.com</strong> or the official link provided on this page. Avoid third-party mirror sites.</span></li>
+              <li className="flex gap-3"><span className="text-primary font-bold">✓</span><span className="text-gray-700">Always download the QQ2 APK from <strong>qq2online.in</strong> or the official link provided on this page. Avoid third-party mirror sites.</span></li>
               <li className="flex gap-3"><span className="text-primary font-bold">✓</span><span className="text-gray-700">Verify the file size is approximately 55 MB. Significantly larger or smaller files may indicate a modified package.</span></li>
               <li className="flex gap-3"><span className="text-primary font-bold">✓</span><span className="text-gray-700">Use a stable Wi-Fi connection to prevent partial downloads that can corrupt the APK file.</span></li>
               <li className="flex gap-3"><span className="text-primary font-bold">✓</span><span className="text-gray-700">After installation, re-disable unknown sources for your browser to maintain device security.</span></li>

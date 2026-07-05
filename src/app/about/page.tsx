@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About QQ2 Game – Our Story & Mission | QQ2 Gaming",
     description: "Learn how QQ2 Gaming became the go-to Android platform for 2M+ players worldwide with 500+ games and top-tier security.",
-    url: "https://qq2online.com/about",
+    url: "https://qq2online.in/about",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "About QQ2 Game" }],
   },
   twitter: {
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
     description: "Learn how QQ2 Gaming became the go-to Android platform for 2M+ players worldwide with 500+ games and top-tier security.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/about" },
+  alternates: { canonical: "https://qq2online.in/about" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "About", item: "https://qq2online.com/about" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "About", item: "https://qq2online.in/about" },
   ],
 };
 

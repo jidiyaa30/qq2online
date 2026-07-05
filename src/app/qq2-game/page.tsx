@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Game – 500+ Premium Games on One Android Platform",
     description: "Explore the QQ2 Game library with 500+ premium titles across every genre. Download free and start playing today.",
-    url: "https://qq2online.com/qq2-game",
+    url: "https://qq2online.in/qq2-game",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Library" }],
   },
   twitter: {
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
     description: "Explore the QQ2 Game library with 500+ premium titles across every genre.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/qq2-game" },
+  alternates: { canonical: "https://qq2online.in/qq2-game" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Game", item: "https://qq2online.com/qq2-game" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Game", item: "https://qq2online.in/qq2-game" },
   ],
 };
 

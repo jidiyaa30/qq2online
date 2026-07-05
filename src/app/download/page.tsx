@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Download QQ2 Game APK – Free Android Install Guide 2026",
     description: "Get the latest QQ2 Game APK for Android. Free, safe, and under 60 MB. Step-by-step guide included.",
-    url: "https://qq2online.com/download",
+    url: "https://qq2online.in/download",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Download QQ2 Game APK" }],
   },
   twitter: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: "Get the latest QQ2 Game APK for Android. Free, safe, and under 60 MB. Step-by-step guide included.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/download" },
+  alternates: { canonical: "https://qq2online.in/download" },
 };
 
 const faqJsonLd = {
@@ -59,8 +59,8 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Download", item: "https://qq2online.com/download" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Download", item: "https://qq2online.in/download" },
   ],
 };
 

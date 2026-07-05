@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "How to Register & Login on QQ2 Game – Complete Tutorial 2026",
     description:
       "Step-by-step guide to creating your QQ2 Game account, logging in, recovering passwords, and securing your profile.",
-    url: "https://qq2online.com/blog/qq2-game-register-login",
+    url: "https://qq2online.in/blog/qq2-game-register-login",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Register & Login Tutorial" }],
   },
   twitter: {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: "Step-by-step guide to creating your QQ2 Game account, logging in, and securing your profile.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-register-login" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-register-login" },
 };
 
 const articleJsonLd = {
@@ -37,12 +37,12 @@ const articleJsonLd = {
   headline: "How to Register & Login on QQ2 Game – Complete Tutorial 2026",
   description:
     "Create your QQ2 Game account and log in securely. Covers registration, login, password recovery, 2FA, and account management.",
-  url: "https://qq2online.com/blog/qq2-game-register-login",
+  url: "https://qq2online.in/blog/qq2-game-register-login",
   datePublished: "2026-06-25",
   dateModified: "2026-06-25",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-register-login" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-register-login" },
   keywords: "QQ2 Game register, QQ2 Game login, create QQ2 account, QQ2 Game sign up, QQ2 login help",
 };
 
@@ -50,9 +50,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "Register & Login", item: "https://qq2online.com/blog/qq2-game-register-login" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "Register & Login", item: "https://qq2online.in/blog/qq2-game-register-login" },
   ],
 };
 

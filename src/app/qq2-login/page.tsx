@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Login – Quick & Secure Account Access",
     description: "Complete QQ2 login guide with all access methods and security tips.",
-    url: "https://qq2online.com/qq2-login",
+    url: "https://qq2online.in/qq2-login",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Login" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Login Guide", description: "Log in to QQ2 quickly and securely.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-login" },
+  alternates: { canonical: "https://qq2online.in/qq2-login" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Login", item: "https://qq2online.com/qq2-login" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Login", item: "https://qq2online.in/qq2-login" },
   ],
 };
 

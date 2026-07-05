@@ -11,19 +11,19 @@ export const metadata: Metadata = {
   openGraph: {
     title: "QQ2 Gamers – Join the Community of Skilled Players",
     description: "Join the QQ2 Gamers community. Player stories, strategies, and tips from top players.",
-    url: "https://qq2online.com/qq2-gamers",
+    url: "https://qq2online.in/qq2-gamers",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Gamers Community" }],
   },
   twitter: { card: "summary_large_image", title: "QQ2 Gamers", description: "Join the QQ2 Gamers community and learn from top players.", images: ["/og-image.png"] },
-  alternates: { canonical: "https://qq2online.com/qq2-gamers" },
+  alternates: { canonical: "https://qq2online.in/qq2-gamers" },
 };
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "QQ2 Gamers", item: "https://qq2online.com/qq2-gamers" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "QQ2 Gamers", item: "https://qq2online.in/qq2-gamers" },
   ],
 };
 

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game Complete Guide 2026 – Everything You Need to Know",
     description:
       "Master QQ2 Game with our definitive 2026 guide covering downloads, registration, rewards, and pro strategies.",
-    url: "https://qq2online.com/blog/qq2-game-complete-guide",
+    url: "https://qq2online.in/blog/qq2-game-complete-guide",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Complete Guide 2026" }],
   },
   twitter: {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     description: "Master QQ2 Game with our definitive 2026 guide covering downloads, registration, rewards, and pro strategies.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-complete-guide" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-complete-guide" },
 };
 
 const articleJsonLd = {
@@ -39,12 +39,12 @@ const articleJsonLd = {
   headline: "QQ2 Game Complete Guide 2026 – Everything You Need to Know",
   description:
     "Master QQ2 Game with our definitive 2026 guide. Learn how to download the APK, register your account, claim rewards, and unlock pro-level strategies.",
-  url: "https://qq2online.com/blog/qq2-game-complete-guide",
+  url: "https://qq2online.in/blog/qq2-game-complete-guide",
   datePublished: "2026-07-01",
   dateModified: "2026-07-01",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-complete-guide" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-complete-guide" },
   keywords: "QQ2 Game guide, QQ2 complete guide, QQ2 APK guide 2026, QQ2 Game tutorial, QQ2 Gaming",
 };
 
@@ -52,9 +52,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "QQ2 Game Complete Guide", item: "https://qq2online.com/blog/qq2-game-complete-guide" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "QQ2 Game Complete Guide", item: "https://qq2online.in/blog/qq2-game-complete-guide" },
   ],
 };
 

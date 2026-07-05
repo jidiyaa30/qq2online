@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "QQ2 Game for Beginners – Start Playing Like a Pro in 2026",
     description:
       "Complete beginner guide to QQ2 Game. Learn how to create your account, navigate the app, and start playing like a pro.",
-    url: "https://qq2online.com/blog/qq2-game-for-beginners",
+    url: "https://qq2online.in/blog/qq2-game-for-beginners",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "QQ2 Game Beginner Guide" }],
   },
   twitter: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description: "Complete beginner guide to QQ2 Game. Create your account, navigate the app, and start playing like a pro.",
     images: ["/og-image.png"],
   },
-  alternates: { canonical: "https://qq2online.com/blog/qq2-game-for-beginners" },
+  alternates: { canonical: "https://qq2online.in/blog/qq2-game-for-beginners" },
 };
 
 const articleJsonLd = {
@@ -35,12 +35,12 @@ const articleJsonLd = {
   headline: "QQ2 Game for Beginners – Start Playing Like a Pro in 2026",
   description:
     "Complete beginner guide to QQ2 Game. Learn how to create your account, navigate the app, choose games, and avoid common mistakes.",
-  url: "https://qq2online.com/blog/qq2-game-for-beginners",
+  url: "https://qq2online.in/blog/qq2-game-for-beginners",
   datePublished: "2026-05-25",
   dateModified: "2026-05-25",
-  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.com" },
-  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.com/blog/qq2-game-for-beginners" },
+  author: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  publisher: { "@type": "Organization", name: "QQ2 Gaming", url: "https://qq2online.in" },
+  mainEntityOfPage: { "@type": "WebPage", "@id": "https://qq2online.in/blog/qq2-game-for-beginners" },
   keywords: "QQ2 for beginners, QQ2 game guide, QQ2 new player, QQ2 getting started, how to play QQ2",
 };
 
@@ -48,9 +48,9 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.com" },
-    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.com/blog" },
-    { "@type": "ListItem", position: 3, name: "QQ2 for Beginners", item: "https://qq2online.com/blog/qq2-game-for-beginners" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://qq2online.in" },
+    { "@type": "ListItem", position: 2, name: "Blog", item: "https://qq2online.in/blog" },
+    { "@type": "ListItem", position: 3, name: "QQ2 for Beginners", item: "https://qq2online.in/blog/qq2-game-for-beginners" },
   ],
 };
 
