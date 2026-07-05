@@ -12,7 +12,7 @@ export default function TrackedCTALink({
   children: React.ReactNode;
 }) {
   const CTA_LINK =
-    "https://share.qq2game.org/share/agent/AA0R99AX?data=eyJtIjoyLCJsYW5nIjoiZW4iLCJpZCI6MX0=";
+    "https://share.qq2game.com/share/agent/AAWWH944?data=eyJtIjoyLCJsYW5nIjoiZW4iLCJpZCI6MX0=";
 
   return (
     <a

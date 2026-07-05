@@ -7,7 +7,7 @@ import { useRouter } from "next/navigation";
 import MobileMenu from "./MobileMenu";
 import { trackCTAClick, trackNavClick } from "@/lib/gtag";
 
-const CTA_LINK = "https://share.qq2game.org/share/agent/AA0R99AX?data=eyJtIjoyLCJsYW5nIjoiZW4iLCJpZCI6MX0=";
+const CTA_LINK = "https://share.qq2game.com/share/agent/AAWWH944?data=eyJtIjoyLCJsYW5nIjoiZW4iLCJpZCI6MX0=";
 
 const navLinks = [
   { name: "Home", href: "/" },
